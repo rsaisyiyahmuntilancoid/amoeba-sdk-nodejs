@@ -1,0 +1,20 @@
+{
+  "name": "@amoeba/service-intelligence-sdk",
+  "version": "1.0.0",
+  "description": "Amoeba Service Intelligence (ASI) Node.js / TypeScript SDK",
+  "type": "module",
+  "main": "./src/index.mjs",
+  "types": "./types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./types/index.d.ts",
+      "import": "./src/index.mjs"
+    }
+  },
+  "scripts": {
+    "test": "node --test test/client.test.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
